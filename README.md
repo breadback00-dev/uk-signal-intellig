@@ -139,6 +139,7 @@ The build pipeline enforces:
 - [SOURCE_MAP.md](SOURCE_MAP.md)
 - [ISSUE_001.md](ISSUE_001.md)
 - [ISSUE_002.md](ISSUE_002.md)
+- [ISSUE_003.md](ISSUE_003.md)
 
 ## Launch And GTM Docs
 

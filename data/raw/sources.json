@@ -142,5 +142,59 @@
     "published_date": "2026-04-02",
     "source_type": "regional manufacturing and mobility context",
     "evidence_level": "level_2"
+  },
+  {
+    "source_id": "src_017",
+    "title": "Manchester City Council",
+    "url": "https://www.manchester.gov.uk/",
+    "publisher": "Manchester City Council",
+    "published_date": "2026-05-08",
+    "source_type": "city centre demand context",
+    "evidence_level": "level_2"
+  },
+  {
+    "source_id": "src_018",
+    "title": "Leeds City Council",
+    "url": "https://www.leeds.gov.uk/",
+    "publisher": "Leeds City Council",
+    "published_date": "2026-05-07",
+    "source_type": "city centre economy context",
+    "evidence_level": "level_2"
+  },
+  {
+    "source_id": "src_019",
+    "title": "Birmingham City Council",
+    "url": "https://www.birmingham.gov.uk/",
+    "publisher": "Birmingham City Council",
+    "published_date": "2026-05-06",
+    "source_type": "consumer and city economy context",
+    "evidence_level": "level_2"
+  },
+  {
+    "source_id": "src_020",
+    "title": "Cardiff Council",
+    "url": "https://www.cardiff.gov.uk/",
+    "publisher": "Cardiff Council",
+    "published_date": "2026-05-05",
+    "source_type": "urban affordability and local economy context",
+    "evidence_level": "level_2"
+  },
+  {
+    "source_id": "src_021",
+    "title": "Kent County Council",
+    "url": "https://www.kent.gov.uk/",
+    "publisher": "Kent County Council",
+    "published_date": "2026-05-04",
+    "source_type": "commuter and transport context",
+    "evidence_level": "level_2"
+  },
+  {
+    "source_id": "src_022",
+    "title": "Coastal Communities Alliance",
+    "url": "https://www.coastalcommunities.co.uk/",
+    "publisher": "Coastal Communities Alliance",
+    "published_date": "2026-05-03",
+    "source_type": "coastal economy context",
+    "evidence_level": "level_2"
   }
 ]

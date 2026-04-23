@@ -271,6 +271,49 @@ def main() -> None:
         trend_issue_filtered = issue_signal_counts[issue_signal_counts["issue_id"].isin(selected_issues)]
         month_filtered = monthly_signal_trend[monthly_signal_trend["issue_id"].isin(selected_issues)]
         month_filtered = month_filtered[month_filtered["month"] != "NaT"]
+        trend_issue_filtered = trend_issue_filtered.sort_values("issue_id")
+
+        st.subheader("Trend Narrative")
+        if len(trend_issue_filtered) >= 2:
+            prev_row = trend_issue_filtered.iloc[-2]
+            latest_row = trend_issue_filtered.iloc[-1]
+
+            signal_delta = int(latest_row["signal_count"] - prev_row["signal_count"])
+            region_delta = int(latest_row["region_count"] - prev_row["region_count"])
+
+            prev_signals = filtered_signals[filtered_signals["issue_id"] == prev_row["issue_id"]]
+            latest_signals = filtered_signals[filtered_signals["issue_id"] == latest_row["issue_id"]]
+            if latest_signals.empty:
+                top_family = "no dominant family (filters removed all rows)"
+            else:
+                top_family = latest_signals["signal_family"].value_counts().idxmax()
+
+            prev_confirmed = int((prev_signals["confidence"] == "confirmed shift").sum())
+            latest_confirmed = int((latest_signals["confidence"] == "confirmed shift").sum())
+            confirmed_delta = latest_confirmed - prev_confirmed
+
+            prev_emerging = int((prev_signals["confidence"] == "emerging pattern").sum())
+            latest_emerging = int((latest_signals["confidence"] == "emerging pattern").sum())
+            emerging_delta = latest_emerging - prev_emerging
+
+            narrative = (
+                f"Latest issue **{latest_row['issue_id']}** vs previous **{prev_row['issue_id']}**: "
+                f"signal volume changed by **{signal_delta:+d}** ({int(prev_row['signal_count'])} -> {int(latest_row['signal_count'])}), "
+                f"region coverage changed by **{region_delta:+d}** ({int(prev_row['region_count'])} -> {int(latest_row['region_count'])}), "
+                f"and the dominant signal family in the latest issue is **{top_family}**. "
+                f"Confidence mix shift: confirmed signals **{confirmed_delta:+d}** ({prev_confirmed} -> {latest_confirmed}) "
+                f"and emerging signals **{emerging_delta:+d}** ({prev_emerging} -> {latest_emerging})."
+            )
+            st.markdown(
+                f"""
+                <div class="dashboard-card">
+                {narrative}
+                </div>
+                """,
+                unsafe_allow_html=True,
+            )
+        else:
+            st.info("Add at least two issues (or broaden filters) to generate a trend narrative.")
 
         left, right = st.columns(2)
         with left:

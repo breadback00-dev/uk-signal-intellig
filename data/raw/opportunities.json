@@ -115,5 +115,59 @@
     "action": "Support operators and investors with local execution strategies in nationally prioritized sectors.",
     "linked_pattern": "p005",
     "priority_rank": 6
+  },
+  {
+    "opportunity_id": "o014",
+    "issue_id": "ISSUE_003",
+    "title": "Build a consumer access-resilience index",
+    "horizon": "immediate",
+    "action": "Rank local markets by accessibility, service density, and demand durability signals.",
+    "linked_pattern": "p006",
+    "priority_rank": 1
+  },
+  {
+    "opportunity_id": "o015",
+    "issue_id": "ISSUE_003",
+    "title": "Track format adaptation as a repricing lead indicator",
+    "horizon": "immediate",
+    "action": "Monitor shifts in basket design, pricing architecture, and format flexibility by location.",
+    "linked_pattern": "p006",
+    "priority_rank": 2
+  },
+  {
+    "opportunity_id": "o016",
+    "issue_id": "ISSUE_003",
+    "title": "Monitor commuter and coastal volatility transfer",
+    "horizon": "immediate",
+    "action": "Build an early-warning dashboard for demand variability in edge geographies.",
+    "linked_pattern": "p006",
+    "priority_rank": 3
+  },
+  {
+    "opportunity_id": "o017",
+    "issue_id": "ISSUE_003",
+    "title": "Launch a consumer fragility early-warning product",
+    "horizon": "6 to 24 months",
+    "action": "Integrate affordability, access, and format signals into a risk scoring framework for operators and investors.",
+    "linked_pattern": "p006",
+    "priority_rank": 4
+  },
+  {
+    "opportunity_id": "o018",
+    "issue_id": "ISSUE_003",
+    "title": "Build place-level demand model redesign advisory",
+    "horizon": "6 to 24 months",
+    "action": "Help operators reframe site strategy using local demand volatility and mobility data.",
+    "linked_pattern": "p006",
+    "priority_rank": 5
+  },
+  {
+    "opportunity_id": "o019",
+    "issue_id": "ISSUE_003",
+    "title": "Create affordability-mobility signal benchmarking",
+    "horizon": "6 to 24 months",
+    "action": "Benchmark urban and edge markets on affordability pressure and movement friction sensitivity.",
+    "linked_pattern": "p006",
+    "priority_rank": 6
   }
 ]

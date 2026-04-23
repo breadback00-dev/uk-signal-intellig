@@ -48,5 +48,15 @@
     "why_it_matters": "Regions with faster labour, permitting, and infrastructure throughput capture value first.",
     "disproof_condition": "Execution performance converges across regions and no longer differentiates outcomes.",
     "score": 19
+  },
+  {
+    "pattern_id": "p006",
+    "title": "Consumer access-affordability divergence",
+    "status": "emerging pattern",
+    "time_horizon": "3 to 12 months",
+    "core_claim": "Consumer resilience is diverging across locations based on access quality, affordability pressure, and adaptability.",
+    "why_it_matters": "Demand durability is increasingly place-conditional, improving timing and allocation decisions for operators and investors.",
+    "disproof_condition": "Demand and margin stability converges across access profiles without adaptation effects.",
+    "score": 18
   }
 ]
