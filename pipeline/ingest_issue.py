@@ -74,9 +74,31 @@ def extract_issue_metadata(issue_path: Path) -> dict:
     }
 
 
+def extract_many(issue_paths: list[Path]) -> dict:
+    issues = [extract_issue_metadata(path) for path in sorted(issue_paths)]
+    all_sources: list[dict] = []
+    seen = set()
+    for issue in issues:
+        for source in issue["sources"]:
+            if source["url"] not in seen:
+                all_sources.append(source)
+                seen.add(source["url"])
+    return {
+        "issue_count": len(issues),
+        "issues": issues,
+        "source_count": len(all_sources),
+        "sources": all_sources,
+    }
+
+
 def main() -> None:
     parser = argparse.ArgumentParser(description="Extract metadata from issue markdown.")
     parser.add_argument("--issue", default="ISSUE_001.md", help="Path to issue markdown file.")
+    parser.add_argument(
+        "--issues-glob",
+        default="",
+        help="Glob pattern for multiple issue files, for example ISSUE_[0-9][0-9][0-9].md.",
+    )
     parser.add_argument(
         "--out",
         default="data/processed/issue_extraction.json",
@@ -84,8 +106,14 @@ def main() -> None:
     )
     args = parser.parse_args()
 
-    issue_path = Path(args.issue)
-    result = extract_issue_metadata(issue_path)
+    if args.issues_glob:
+        issue_paths = list(Path.cwd().glob(args.issues_glob))
+        if not issue_paths:
+            raise FileNotFoundError(f"No issue files matched glob: {args.issues_glob}")
+        result = extract_many(issue_paths)
+    else:
+        issue_path = Path(args.issue)
+        result = extract_issue_metadata(issue_path)
 
     out_path = Path(args.out)
     out_path.parent.mkdir(parents=True, exist_ok=True)

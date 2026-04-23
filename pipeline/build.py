@@ -131,6 +131,7 @@ def _build_summary(signals: pd.DataFrame, clusters: pd.DataFrame, patterns: pd.D
 def _build_quality_report(
     signals: pd.DataFrame, clusters: pd.DataFrame, sources: pd.DataFrame
 ) -> dict[str, Any]:
+    signal_issue = signals.merge(clusters[["cluster_id", "issue_id"]], on="cluster_id", how="left")
     return {
         "null_check": {
             "signals_null_cells": int(signals.isnull().sum().sum()),
@@ -147,7 +148,29 @@ def _build_quality_report(
             "signals_by_family": signals["signal_family"].value_counts().to_dict(),
             "signals_by_confidence": signals["confidence"].value_counts().to_dict(),
             "signals_by_evidence": signals["evidence_level"].value_counts().to_dict(),
+            "signals_by_issue": signal_issue["issue_id"].value_counts().to_dict(),
         },
+    }
+
+
+def _build_trend_outputs(signals: pd.DataFrame, clusters: pd.DataFrame) -> dict[str, pd.DataFrame]:
+    signal_issue = signals.merge(clusters[["cluster_id", "issue_id"]], on="cluster_id", how="left")
+    signal_issue["date"] = pd.to_datetime(signal_issue["date"], errors="coerce")
+    signal_issue["month"] = signal_issue["date"].dt.to_period("M").astype(str)
+
+    issue_signal_counts = (
+        signal_issue.groupby("issue_id", as_index=False)
+        .agg(signal_count=("signal_id", "count"), region_count=("region", "nunique"))
+        .sort_values("issue_id")
+    )
+    monthly_signal_trend = (
+        signal_issue.groupby(["month", "issue_id"], as_index=False)
+        .agg(signal_count=("signal_id", "count"))
+        .sort_values(["month", "issue_id"])
+    )
+    return {
+        "issue_signal_counts": issue_signal_counts,
+        "monthly_signal_trend": monthly_signal_trend,
     }
 
 
@@ -185,6 +208,11 @@ def build_datasets(base_dir: Path | None = None) -> dict[str, Any]:
         json.dumps(quality_report, indent=2),
         encoding="utf-8",
     )
+
+    trend_outputs = _build_trend_outputs(signals, clusters)
+    for name, trend_df in trend_outputs.items():
+        trend_df.to_csv(processed_dir / f"{name}.csv", index=False)
+
     return summary
 
 

@@ -27,7 +27,7 @@ This project demonstrates how to transform markdown-based UK signal research int
 3. Build datasets:
    - `python -m pipeline.build`
 4. Optional extraction from markdown issue file:
-   - `python -m pipeline.ingest_issue --issue ISSUE_001.md --out data/processed/issue_extraction.json`
+   - `python -m pipeline.ingest_issue --issues-glob ISSUE_[0-9][0-9][0-9].md --out data/processed/issue_extraction.json`
 5. Run tests:
    - `python -m unittest discover -s tests`
 6. Launch dashboard:
@@ -125,6 +125,7 @@ The build pipeline enforces:
 - Cluster Explorer
 - Pattern Library
 - Source Provenance
+- Multi-Issue Trends
 - Data Quality
 
 ## Core Strategy Docs
@@ -137,6 +138,7 @@ The build pipeline enforces:
 - [SIGNAL_TAXONOMY.md](SIGNAL_TAXONOMY.md)
 - [SOURCE_MAP.md](SOURCE_MAP.md)
 - [ISSUE_001.md](ISSUE_001.md)
+- [ISSUE_002.md](ISSUE_002.md)
 
 ## Launch And GTM Docs
 

@@ -88,5 +88,59 @@
     "published_date": "2025-10-15",
     "source_type": "government agency update",
     "evidence_level": "level_1"
+  },
+  {
+    "source_id": "src_011",
+    "title": "Careers in the UK: Barrow",
+    "url": "https://www.baesystems.com/en/careers/careers-in-the-uk/barrow",
+    "publisher": "BAE Systems",
+    "published_date": "2026-04-10",
+    "source_type": "defence workforce update",
+    "evidence_level": "level_2"
+  },
+  {
+    "source_id": "src_012",
+    "title": "Plymouth City Council",
+    "url": "https://www.plymouth.gov.uk/",
+    "publisher": "Plymouth City Council",
+    "published_date": "2026-04-12",
+    "source_type": "regional defence and growth context",
+    "evidence_level": "level_2"
+  },
+  {
+    "source_id": "src_013",
+    "title": "Tees Valley Combined Authority",
+    "url": "https://www.teesvalley-ca.gov.uk/",
+    "publisher": "Tees Valley Combined Authority",
+    "published_date": "2026-04-08",
+    "source_type": "industrial transition update",
+    "evidence_level": "level_2"
+  },
+  {
+    "source_id": "src_014",
+    "title": "Humber Local Enterprise Partnership",
+    "url": "https://www.humberlep.org/",
+    "publisher": "Humber LEP",
+    "published_date": "2026-04-05",
+    "source_type": "regional transition context",
+    "evidence_level": "level_2"
+  },
+  {
+    "source_id": "src_015",
+    "title": "Advanced Manufacturing Research Centre",
+    "url": "https://www.amrc.co.uk/",
+    "publisher": "University of Sheffield AMRC",
+    "published_date": "2026-04-03",
+    "source_type": "advanced manufacturing ecosystem update",
+    "evidence_level": "level_2"
+  },
+  {
+    "source_id": "src_016",
+    "title": "West Midlands Combined Authority",
+    "url": "https://www.wmca.org.uk/",
+    "publisher": "West Midlands Combined Authority",
+    "published_date": "2026-04-02",
+    "source_type": "regional manufacturing and mobility context",
+    "evidence_level": "level_2"
   }
 ]

@@ -82,8 +82,11 @@ def main() -> None:
     sources = _load_table("sources")
     patterns = _load_table("patterns")
     opportunities = _load_table("opportunities")
+    issue_signal_counts = _load_table("issue_signal_counts")
+    monthly_signal_trend = _load_table("monthly_signal_trend")
     summary = _load_summary()
     quality = _load_quality()
+    signal_issue = signals.merge(clusters[["cluster_id", "issue_id"]], on="cluster_id", how="left")
 
     st.markdown('<div class="dashboard-title">UK Signal Intelligence Dashboard</div>', unsafe_allow_html=True)
     st.markdown(
@@ -112,16 +115,30 @@ def main() -> None:
         sorted(signals["evidence_level"].unique()),
         default=sorted(signals["evidence_level"].unique()),
     )
+    selected_issues = st.sidebar.multiselect(
+        "Issue",
+        sorted(signal_issue["issue_id"].dropna().unique()),
+        default=sorted(signal_issue["issue_id"].dropna().unique()),
+    )
 
-    filtered_signals = signals[
-        signals["region"].isin(selected_regions)
-        & signals["signal_family"].isin(selected_families)
-        & signals["confidence"].isin(selected_confidence)
-        & signals["evidence_level"].isin(selected_evidence)
+    filtered_signals = signal_issue[
+        signal_issue["region"].isin(selected_regions)
+        & signal_issue["signal_family"].isin(selected_families)
+        & signal_issue["confidence"].isin(selected_confidence)
+        & signal_issue["evidence_level"].isin(selected_evidence)
+        & signal_issue["issue_id"].isin(selected_issues)
     ]
 
-    tab_overview, tab_geo, tab_clusters, tab_patterns, tab_sources, tab_quality = st.tabs(
-        ["Overview", "Geography", "Cluster Explorer", "Pattern Library", "Source Provenance", "Data Quality"]
+    tab_overview, tab_geo, tab_clusters, tab_patterns, tab_sources, tab_trends, tab_quality = st.tabs(
+        [
+            "Overview",
+            "Geography",
+            "Cluster Explorer",
+            "Pattern Library",
+            "Source Provenance",
+            "Multi-Issue Trends",
+            "Data Quality",
+        ]
     )
 
     with tab_overview:
@@ -249,6 +266,45 @@ def main() -> None:
             hide_index=True,
             column_config={"url": st.column_config.LinkColumn("Source URL")},
         )
+
+    with tab_trends:
+        trend_issue_filtered = issue_signal_counts[issue_signal_counts["issue_id"].isin(selected_issues)]
+        month_filtered = monthly_signal_trend[monthly_signal_trend["issue_id"].isin(selected_issues)]
+        month_filtered = month_filtered[month_filtered["month"] != "NaT"]
+
+        left, right = st.columns(2)
+        with left:
+            fig_issue = px.bar(
+                trend_issue_filtered.sort_values("issue_id"),
+                x="issue_id",
+                y="signal_count",
+                color="issue_id",
+                title="Signals Per Issue",
+                color_discrete_sequence=px.colors.qualitative.Set2,
+            )
+            st.plotly_chart(fig_issue, use_container_width=True)
+
+        with right:
+            fig_issue_region = px.bar(
+                trend_issue_filtered.sort_values("issue_id"),
+                x="issue_id",
+                y="region_count",
+                color="issue_id",
+                title="Region Coverage Per Issue",
+                color_discrete_sequence=px.colors.qualitative.Pastel,
+            )
+            st.plotly_chart(fig_issue_region, use_container_width=True)
+
+        fig_monthly = px.line(
+            month_filtered.sort_values("month"),
+            x="month",
+            y="signal_count",
+            color="issue_id",
+            markers=True,
+            title="Monthly Signal Trend by Issue",
+            color_discrete_sequence=px.colors.qualitative.Prism,
+        )
+        st.plotly_chart(fig_monthly, use_container_width=True)
 
     with tab_quality:
         st.subheader("Pipeline Data Quality Report")

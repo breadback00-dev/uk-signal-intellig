@@ -38,5 +38,15 @@
     "why_it_matters": "Procurement and delivery pathways become a strategic layer for investment and advisory services.",
     "disproof_condition": "Major schemes revert to fragmented local one-off delivery arrangements.",
     "score": 15
+  },
+  {
+    "pattern_id": "p005",
+    "title": "Strategic industry execution race",
+    "status": "emerging pattern",
+    "time_horizon": "6 to 24 months",
+    "core_claim": "Regional execution quality is becoming the decisive factor in UK strategic industry outcomes.",
+    "why_it_matters": "Regions with faster labour, permitting, and infrastructure throughput capture value first.",
+    "disproof_condition": "Execution performance converges across regions and no longer differentiates outcomes.",
+    "score": 19
   }
 ]

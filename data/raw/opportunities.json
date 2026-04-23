@@ -61,5 +61,59 @@
     "action": "Design products that identify where implementation friction is most likely to delay market outcomes.",
     "linked_pattern": "p001",
     "priority_rank": 7
+  },
+  {
+    "opportunity_id": "o008",
+    "issue_id": "ISSUE_002",
+    "title": "Build a defence execution risk monitor by regional node",
+    "horizon": "immediate",
+    "action": "Track labour, supplier depth, and delivery bottlenecks across defence-linked regions.",
+    "linked_pattern": "p005",
+    "priority_rank": 1
+  },
+  {
+    "opportunity_id": "o009",
+    "issue_id": "ISSUE_002",
+    "title": "Track permitting and grid readiness for transition projects",
+    "horizon": "immediate",
+    "action": "Create a region-level bottleneck index for permits, infrastructure dependencies, and execution delays.",
+    "linked_pattern": "p005",
+    "priority_rank": 2
+  },
+  {
+    "opportunity_id": "o010",
+    "issue_id": "ISSUE_002",
+    "title": "Build a manufacturing skills conversion index",
+    "horizon": "immediate",
+    "action": "Measure training-to-hiring conversion rates for advanced manufacturing hubs.",
+    "linked_pattern": "p005",
+    "priority_rank": 3
+  },
+  {
+    "opportunity_id": "o011",
+    "issue_id": "ISSUE_002",
+    "title": "Launch regional execution benchmarking for investors",
+    "horizon": "6 to 24 months",
+    "action": "Compare regions on labour readiness, infrastructure velocity, and institutional coordination.",
+    "linked_pattern": "p005",
+    "priority_rank": 4
+  },
+  {
+    "opportunity_id": "o012",
+    "issue_id": "ISSUE_002",
+    "title": "Build labour-infrastructure early warning models",
+    "horizon": "6 to 24 months",
+    "action": "Use labour and permitting metrics to flag project delay risk before public slippage.",
+    "linked_pattern": "p005",
+    "priority_rank": 5
+  },
+  {
+    "opportunity_id": "o013",
+    "issue_id": "ISSUE_002",
+    "title": "Offer place-level strategic industry execution advisory",
+    "horizon": "6 to 24 months",
+    "action": "Support operators and investors with local execution strategies in nationally prioritized sectors.",
+    "linked_pattern": "p005",
+    "priority_rank": 6
   }
 ]

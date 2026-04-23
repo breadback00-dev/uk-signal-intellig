@@ -8,7 +8,7 @@ from pathlib import Path
 import pandas as pd
 
 from pipeline.build import build_datasets
-from pipeline.ingest_issue import extract_issue_metadata
+from pipeline.ingest_issue import extract_issue_metadata, extract_many
 
 
 class PipelineBuildTests(unittest.TestCase):
@@ -26,6 +26,8 @@ class PipelineBuildTests(unittest.TestCase):
             processed / "opportunities.csv",
             processed / "summary_metrics.json",
             processed / "quality_report.json",
+            processed / "issue_signal_counts.csv",
+            processed / "monthly_signal_trend.csv",
         ]
         for output in required_outputs:
             self.assertTrue(output.exists(), f"Expected output missing: {output}")
@@ -72,6 +74,11 @@ class PipelineBuildTests(unittest.TestCase):
         self.assertEqual(payload["issue_id"], "Issue 001")
         self.assertGreaterEqual(payload["cluster_count"], 4)
         self.assertGreaterEqual(payload["source_count"], 10)
+
+    def test_multi_issue_extraction_returns_two_issues(self) -> None:
+        payload = extract_many([Path("ISSUE_001.md"), Path("ISSUE_002.md")])
+        self.assertEqual(payload["issue_count"], 2)
+        self.assertGreaterEqual(payload["source_count"], 16)
 
 
 if __name__ == "__main__":
