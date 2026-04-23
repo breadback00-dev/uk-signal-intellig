@@ -1,0 +1,92 @@
+[
+  {
+    "source_id": "src_001",
+    "title": "Chancellor backs North with 1.7bn for city centre projects",
+    "url": "https://www.gov.uk/government/news/chancellor-backs-north-with-17bn-for-city-centre-projects",
+    "publisher": "HM Treasury",
+    "published_date": "2026-03-17",
+    "source_type": "government announcement",
+    "evidence_level": "level_1"
+  },
+  {
+    "source_id": "src_002",
+    "title": "Liverpool City Region receives 95m for city centre projects",
+    "url": "https://liverpoolcityregion-ca.gov.uk/news/chancellor-backs-the-liverpool-city-region-with-95m-for-held-up-city-centre-projects/",
+    "publisher": "Liverpool City Region Combined Authority",
+    "published_date": "2026-03-17",
+    "source_type": "combined authority update",
+    "evidence_level": "level_1"
+  },
+  {
+    "source_id": "src_003",
+    "title": "Interim CEO appointed for Greater Essex Combined Authority",
+    "url": "https://www.essex.gov.uk/news/2025/interim-ceo-appointed-greater-essex-combined-authority",
+    "publisher": "Essex County Council",
+    "published_date": "2025-11-21",
+    "source_type": "county council update",
+    "evidence_level": "level_1"
+  },
+  {
+    "source_id": "src_004",
+    "title": "Invest East launched to drive multi-billion growth opportunity",
+    "url": "https://www.localgoveasteng.gov.uk/leaders-unite-at-infrastructure-investment-conference-as-jack-abbott-mp-launches-invest-east-to-drive-multi-billion-pound-growth-opportunity/",
+    "publisher": "Local Government East",
+    "published_date": "2026-03-06",
+    "source_type": "regional initiative launch",
+    "evidence_level": "level_1"
+  },
+  {
+    "source_id": "src_005",
+    "title": "Mayor set to award 53.6m for transport improvements",
+    "url": "https://www.northeast-ca.gov.uk/news/transport/mayor-set-to-award-53-6m-for-transport-improvements",
+    "publisher": "North East Combined Authority",
+    "published_date": "2026-03-11",
+    "source_type": "combined authority transport announcement",
+    "evidence_level": "level_1"
+  },
+  {
+    "source_id": "src_006",
+    "title": "Essex secures 68m to support bus services",
+    "url": "https://www.essex.gov.uk/news/2026/essex-secures-ps68m-support-bus-services",
+    "publisher": "Essex County Council",
+    "published_date": "2026-01-07",
+    "source_type": "county council transport funding update",
+    "evidence_level": "level_1"
+  },
+  {
+    "source_id": "src_007",
+    "title": "West of England Transport Vision",
+    "url": "https://www.westofengland-ca.gov.uk/wp-content/uploads/2026/02/J13599-Transport-Vision-document-AW-low-res.pdf",
+    "publisher": "West of England Combined Authority",
+    "published_date": "2026-02-01",
+    "source_type": "transport strategy",
+    "evidence_level": "level_1"
+  },
+  {
+    "source_id": "src_008",
+    "title": "Muse announced as preferred development partner for Bristol Temple Quarter",
+    "url": "https://www.bristoltemplequarter.com/news/muse-places-ltd-announced-as-preferred-development-partner-for-bristol-temple-quarter/",
+    "publisher": "Bristol Temple Quarter",
+    "published_date": "2026-01-08",
+    "source_type": "regeneration partner announcement",
+    "evidence_level": "level_1"
+  },
+  {
+    "source_id": "src_009",
+    "title": "Major step forward for Purfleet-on-Thames regeneration",
+    "url": "https://www.thurrock.gov.uk/news/purfleet-on-thames-growth/major-step-forward-for-purfleet%E2%80%91on%E2%80%91thames-regeneration",
+    "publisher": "Thurrock Council",
+    "published_date": "2026-03-19",
+    "source_type": "council regeneration update",
+    "evidence_level": "level_1"
+  },
+  {
+    "source_id": "src_010",
+    "title": "Central Docks groundbreaking marks major milestone in Liverpool Waters regeneration",
+    "url": "https://www.gov.uk/government/news/central-docks-groundbreaking-marks-major-milestone-in-liverpool-waters-regeneration",
+    "publisher": "Homes England",
+    "published_date": "2025-10-15",
+    "source_type": "government agency update",
+    "evidence_level": "level_1"
+  }
+]

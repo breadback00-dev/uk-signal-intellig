@@ -1,0 +1,28 @@
+# Issue Archive
+
+## Purpose
+
+This archive tracks each issue, its core thesis, and what decision-useful output it produced.
+
+## Archive Index
+
+| Issue | Date | Status | Coverage Window | Core Thesis | Primary Pattern Type | Decision Asset |
+|---|---|---|---|---|---|---|
+| [ISSUE_001.md](ISSUE_001.md) | 14 April 2026 | Published | Nov 2025 to Mar 2026 signals | Britain is assembling regional growth systems faster than it is removing local friction. | Corridor logic, devolution packaging, transport-as-infrastructure, repeat delivery actors | Regional systems opportunity map |
+| ISSUE_002.md | Target: 28 April 2026 | Planned | Last 30-120 days | To be finalized | To be finalized | Narrow opportunity memo |
+| ISSUE_003.md | Target: 12 May 2026 | Planned | Last 30-120 days | To be finalized | To be finalized | Decision playbook |
+
+## Minimum Standard Per Published Issue
+
+- Date-stamped headline that reframes the board
+- Three or more valid cross-city clusters
+- Evidence links and dates for each cluster
+- Explicit disproof conditions for each cluster
+- Immediate opportunities ranked by actionability
+- A companion decision asset (memo, map, or playbook)
+
+## Editorial Cadence
+
+- Weekly: one issue draft cycle
+- Biweekly: one published issue
+- Monthly: one pattern library refresh

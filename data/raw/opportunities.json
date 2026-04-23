@@ -1,0 +1,65 @@
+[
+  {
+    "opportunity_id": "o001",
+    "issue_id": "ISSUE_001",
+    "title": "Build regional intelligence products for corridor-level decision making",
+    "horizon": "immediate",
+    "action": "Develop investor and operator briefings that track corridor logic, devolution packaging, and transport-led repricing.",
+    "linked_pattern": "p001",
+    "priority_rank": 1
+  },
+  {
+    "opportunity_id": "o002",
+    "issue_id": "ISSUE_001",
+    "title": "Map transport winner corridors before repricing is obvious",
+    "horizon": "immediate",
+    "action": "Identify service corridors with strong policy support and likely commercial spillover for early positioning.",
+    "linked_pattern": "p003",
+    "priority_rank": 2
+  },
+  {
+    "opportunity_id": "o003",
+    "issue_id": "ISSUE_001",
+    "title": "Build services for institutional regeneration ecosystems",
+    "horizon": "immediate",
+    "action": "Offer stakeholder mapping, procurement intelligence, and phased occupancy strategy for repeat delivery actors.",
+    "linked_pattern": "p004",
+    "priority_rank": 3
+  },
+  {
+    "opportunity_id": "o004",
+    "issue_id": "ISSUE_001",
+    "title": "Track edge-region governance and investability gaps",
+    "horizon": "immediate",
+    "action": "Monitor regions like Essex where governance reform may move faster than market attention.",
+    "linked_pattern": "p001",
+    "priority_rank": 4
+  },
+  {
+    "opportunity_id": "o005",
+    "issue_id": "ISSUE_001",
+    "title": "Create regional talent and skills mapping products",
+    "horizon": "6 to 24 months",
+    "action": "Map labor movement, university commercialization, and skills bottlenecks across combined authorities.",
+    "linked_pattern": "p001",
+    "priority_rank": 5
+  },
+  {
+    "opportunity_id": "o006",
+    "issue_id": "ISSUE_001",
+    "title": "Track repeat regeneration actors as a strategic dataset",
+    "horizon": "6 to 24 months",
+    "action": "Build a reusable actor network dataset that links master developers, councils, and funding pathways.",
+    "linked_pattern": "p004",
+    "priority_rank": 6
+  },
+  {
+    "opportunity_id": "o007",
+    "issue_id": "ISSUE_001",
+    "title": "Convert public growth ambition into local execution intelligence",
+    "horizon": "6 to 24 months",
+    "action": "Design products that identify where implementation friction is most likely to delay market outcomes.",
+    "linked_pattern": "p001",
+    "priority_rank": 7
+  }
+]

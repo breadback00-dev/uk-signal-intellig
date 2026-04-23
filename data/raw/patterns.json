@@ -1,0 +1,42 @@
+[
+  {
+    "pattern_id": "p001",
+    "title": "Regional systems assembly",
+    "status": "emerging pattern",
+    "time_horizon": "6 to 24 months",
+    "core_claim": "UK growth is increasingly organized through regional systems while local execution friction remains high.",
+    "why_it_matters": "Decision advantage sits in the gap between strategic system design and real implementation.",
+    "disproof_condition": "Regional governance and funding do not convert into executable programs or market behavior change.",
+    "score": 17
+  },
+  {
+    "pattern_id": "p002",
+    "title": "Corridor-level repricing",
+    "status": "emerging pattern",
+    "time_horizon": "6 to 12 months",
+    "core_claim": "Corridors are becoming more investable units than isolated city stories.",
+    "why_it_matters": "Actors who model corridor dependencies early can capture timing advantage.",
+    "disproof_condition": "Policy and funding flows re-fragment and stop aligning across corridor nodes.",
+    "score": 16
+  },
+  {
+    "pattern_id": "p003",
+    "title": "Transport-as-growth infrastructure",
+    "status": "emerging pattern",
+    "time_horizon": "6 to 24 months",
+    "core_claim": "Transport is being reframed as an enabling growth platform rather than only a service function.",
+    "why_it_matters": "Movement quality can be a leading indicator for local repricing and operating model viability.",
+    "disproof_condition": "Transport funding does not improve service reliability, usage, or investor behavior.",
+    "score": 18
+  },
+  {
+    "pattern_id": "p004",
+    "title": "Standardized regeneration delivery",
+    "status": "emerging pattern",
+    "time_horizon": "12 to 24 months",
+    "core_claim": "Repeat institutional actors and delivery structures are recurring across major regeneration schemes.",
+    "why_it_matters": "Procurement and delivery pathways become a strategic layer for investment and advisory services.",
+    "disproof_condition": "Major schemes revert to fragmented local one-off delivery arrangements.",
+    "score": 15
+  }
+]
