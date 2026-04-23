@@ -8,6 +8,7 @@ from pathlib import Path
 import pandas as pd
 
 from pipeline.build import build_datasets
+from pipeline.ingest_issue import extract_issue_metadata
 
 
 class PipelineBuildTests(unittest.TestCase):
@@ -65,6 +66,12 @@ class PipelineBuildTests(unittest.TestCase):
         self.assertIn("null_check", quality)
         self.assertIn("uniqueness_check", quality)
         self.assertIn("distribution_check", quality)
+
+    def test_issue_extraction_returns_clusters_and_sources(self) -> None:
+        payload = extract_issue_metadata(Path("ISSUE_001.md"))
+        self.assertEqual(payload["issue_id"], "Issue 001")
+        self.assertGreaterEqual(payload["cluster_count"], 4)
+        self.assertGreaterEqual(payload["source_count"], 10)
 
 
 if __name__ == "__main__":

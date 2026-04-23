@@ -26,14 +26,17 @@ This project demonstrates how to transform markdown-based UK signal research int
    - `pip install -r requirements.txt`
 3. Build datasets:
    - `python -m pipeline.build`
-4. Run tests:
+4. Optional extraction from markdown issue file:
+   - `python -m pipeline.ingest_issue --issue ISSUE_001.md --out data/processed/issue_extraction.json`
+5. Run tests:
    - `python -m unittest discover -s tests`
-5. Launch dashboard:
+6. Launch dashboard:
    - `streamlit run dashboard/app.py`
 
 ### Optional one-command local runner (PowerShell)
 
 - `.\tasks.ps1 -Task all`
+- `.\tasks.ps1 -Task extract`
 
 ## Data Model
 
