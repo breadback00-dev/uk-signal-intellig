@@ -155,3 +155,4 @@ The build pipeline enforces:
 
 - [ARCHITECTURE.md](docs/ARCHITECTURE.md)
 - [PORTFOLIO_CASE_STUDY.md](docs/PORTFOLIO_CASE_STUDY.md)
+- [NEXT_STEPS.md](docs/NEXT_STEPS.md)
