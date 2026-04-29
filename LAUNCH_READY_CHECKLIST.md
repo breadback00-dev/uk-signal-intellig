@@ -7,8 +7,8 @@
 - [x] Linking framework defined
 - [x] Issue template created
 - [x] Issue 001 published
-- [ ] Issue 002 drafted
-- [ ] Issue 003 drafted
+- [x] Issue 002 drafted
+- [x] Issue 003 drafted
 
 ## Data Engineering
 
