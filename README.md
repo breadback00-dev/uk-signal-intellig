@@ -1,6 +1,8 @@
 # UK Signal Intelligence Dashboard
 
-Data Engineering and Analytics portfolio project that converts unstructured strategic intelligence into reproducible datasets and a Streamlit decision dashboard.
+Data engineering and analytics portfolio project that converts unstructured UK strategic-intelligence notes into reproducible datasets and an interactive Streamlit decision dashboard.
+
+![UK Signal Intelligence Dashboard](docs/dashboard-screenshot.png)
 
 ## Portfolio Story
 
@@ -9,6 +11,8 @@ This project demonstrates how to transform markdown-based UK signal research int
 - validated structured data tables
 - reproducible ETL-style build outputs
 - an interactive dashboard with source traceability
+
+It is designed to show the whole analytics workflow: source notes, schema rules, build pipeline, processed outputs, quality checks, and a dashboard for exploring geographic signals, clusters, patterns, source provenance, and multi-issue trends.
 
 ## Repository Structure
 
@@ -32,6 +36,8 @@ This project demonstrates how to transform markdown-based UK signal research int
    - `python -m unittest discover -s tests`
 6. Launch dashboard:
    - `streamlit run dashboard/app.py`
+
+The pipeline currently builds 22 signals, 10 clusters, 6 patterns, 22 sources, and 8 UK regions from the included seed data.
 
 ### Optional one-command local runner (PowerShell)
 

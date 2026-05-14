@@ -63,6 +63,20 @@ def _apply_style() -> None:
             color: #345072;
             margin-bottom: 1rem;
         }
+        div[data-testid="stMetric"] {
+            background: rgba(255, 255, 255, 0.92);
+            border: 1px solid #d7dfeb;
+            border-radius: 12px;
+            padding: 0.85rem 1rem;
+            box-shadow: 0 4px 12px rgba(19, 39, 66, 0.07);
+        }
+        div[data-testid="stMetricLabel"] p {
+            color: #345072;
+            font-weight: 700;
+        }
+        div[data-testid="stMetricValue"] {
+            color: #15243d;
+        }
         </style>
         """,
         unsafe_allow_html=True,
